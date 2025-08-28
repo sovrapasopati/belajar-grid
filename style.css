@@ -1,0 +1,64 @@
+.container-flex{
+    display: flex;
+}
+
+.container-grid{
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    grid-template-rows: 1fr 3fr 1fr;
+    /* gap: 20px; */
+    column-gap: 20px;
+    row-gap: 10px;
+}
+
+.bg-red{
+    background-color: red;
+}
+
+.bg-yellow{
+    background-color: yellow;
+}
+
+.bg-green{
+    background-color: green;
+}
+
+.bg-orange{
+    background-color: orange;
+}
+
+.bg-purple{
+    background-color: purple;
+}
+
+.container-grid-2{
+    display: grid;
+    grid-template-areas: "header header";
+}
+
+.wrap-3{
+    display: grid;
+    grid-template-areas:"shell hero " "footer hero ";
+    gap: 10px;
+    grid-template-columns: 200px;
+    margin-top: 20px;
+}
+
+.shell{
+    grid-area: shell; background: blue;
+    border: 1px solid;
+    padding: 10px;
+}
+
+.hero{
+    grid-area: hero; background: purple;
+    border: 1px solid;
+    padding: 10px;
+}
+
+.footer{
+    grid-area: footer; background: red;
+    border: 1px;
+    padding: 10px;
+}
+   
